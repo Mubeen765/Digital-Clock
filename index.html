@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="overflow-hidden">
+
+    <section
+        class="w-full h-screen bg-[url('/image/aaa.png')] bg-center bg-cover flex justify-center items-center relative">
+
+
+        <div class="absolute inset-0 bg-[#00000022] backdrop-blur-sm"></div>
+
+
+        <div class="w-100 h-50 relative rounded-[13px] border border-[#00e1ff]/70 bg-[#c1c1c12d] 
+                backdrop-blur-md shadow-[0_0_25px_#00e1ff80] 
+                flex justify-center items-center z-10">
+            <div class=" absolute top-3 text-3xl text-white font-medium drop-shadow-[0_0_8px_#00e1ff]">Digital Clock</div>
+
+            <span id="hour" class="text-6xl drop-shadow-[0_0_8px_#00e1ff] text-[#00e1ff]/70">00</span>
+            <span class="text-6xl text-[#00e1ff]/70"> : </span>
+            <span id="mint" class="text-6xl text-[#00e1ff]/70 drop-shadow-[0_0_8px_#00e1ff]"> 00 </span>
+            <span class="text-6xl text-[#00e1ff]/70"> : </span>
+            <span id="sec" class="text-6xl text-[#00e1ff]/70 drop-shadow-[0_0_8px_#00e1ff]"> 00</span>
+
+            <span id="ampm" class="text-[20px] text-white drop-shadow-[0_0_8px_#00e1ff] absolute right-13 top-18">AM</span>
+
+
+
+
+
+            <div class="absolute top-35 drop-shadow-[0_0_8px_#00e1ff]  text-white font-bold left-28">HR</div>
+            <div class="absolute top-35 drop-shadow-[0_0_8px_#00e1ff]  text-white font-bold left-46">MIN</div>
+            <div class="absolute top-35 drop-shadow-[0_0_8px_#00e1ff]  text-white font-bold right-27">SEC</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
